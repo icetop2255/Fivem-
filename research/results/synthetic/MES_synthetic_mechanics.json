@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "source": "synthetic seed=7 days=250",
+    "instrument": "MES",
+    "bars": 69000,
+    "first_bar": "2025-01-05 18:05:00-05:00",
+    "last_bar": "2025-12-19 17:00:00-05:00",
+    "signals_generated": 74,
+    "runtime_s": 32.4,
+    "profit_target": 1500.0,
+    "max_drawdown": 1000.0,
+    "trail_mode": "IntradayRealTime",
+    "risk_per_trade": 120.0
+  },
+  "trades": {
+    "total_trades": 33,
+    "win_rate": 0.3939393939393939,
+    "profit_factor": 0.5618627854600053,
+    "net_profit": -361.84,
+    "avg_win": 35.69384615384615,
+    "avg_loss": -41.293,
+    "avg_rr_realized": 0.8644042853230851,
+    "avg_r_multiple": -0.26679293567626533,
+    "expectancy_per_trade": -10.964848484848485,
+    "max_consecutive_losses": 6,
+    "max_closed_drawdown": 494.65000000000003,
+    "long_trades": 20,
+    "short_trades": 13,
+    "by_setup": {
+      "Breakout-Retest": 32,
+      "Liquidity-Sweep": 1
+    },
+    "by_exit": {
+      "stop": 26,
+      "target": 6,
+      "stop level reached intrabar": 1
+    },
+    "max_intraday_open_equity_dd": 564.570000000007
+  },
+  "daily": {
+    "calendar_sessions": 250,
+    "sessions_traded": 29,
+    "positive_days_pct": 0.3103448275862069,
+    "avg_day_pnl_traded": -12.477241379311353,
+    "best_day": 213.77999999999884,
+    "worst_day": -127.43999999999869,
+    "best_day_share_of_net": NaN
+  },
+  "attempts": {
+    "attempts_finished": 0,
+    "passed": 0,
+    "failed": 0,
+    "still_open": 1,
+    "pass_rate": NaN,
+    "avg_trading_days_to_pass": NaN,
+    "avg_calendar_days_to_pass": NaN,
+    "median_min_cushion": 324.179999999993
+  },
+  "rolling": {
+    "attempts_finished": 0,
+    "passed": 0,
+    "failed": 0,
+    "still_open": 63,
+    "pass_rate": NaN,
+    "avg_trading_days_to_pass": NaN,
+    "avg_calendar_days_to_pass": NaN,
+    "median_min_cushion": 475.5099999999911
+  },
+  "config": {
+    "starting_balance": 25000.0,
+    "profit_target": 1500.0,
+    "max_drawdown": 1000.0,
+    "max_mini_contracts": 4,
+    "max_micro_contracts": 40,
+    "min_trading_days": 1,
+    "phase": "Evaluation",
+    "trail_mode": "IntradayRealTime",
+    "hwm_includes_unrealized": true,
+    "breach_on_open_equity": true,
+    "lock_mode": "LockAtStartPlusOffset",
+    "trail_lock_offset": 100.0,
+    "risk_per_trade": 120.0,
+    "risk_pct_of_cushion": 15.0,
+    "safety_buffer": 200.0,
+    "emergency_flatten_buffer": 75.0,
+    "daily_loss_limit": 300.0,
+    "daily_profit_cap": 0.0,
+    "max_consecutive_losses": 3,
+    "max_trades_per_day": 4,
+    "min_bars_between_trades": 3,
+    "cooldown_bars_after_loss": 6,
+    "commission_rt": null,
+    "slippage_ticks": 1,
+    "target_buffer": 25.0,
+    "close_trade_at_target": true,
+    "reward_risk": 2.0,
+    "stop_buffer_ticks": 2,
+    "min_stop_atr": 0.5,
+    "max_stop_atr": 2.5,
+    "use_breakeven": true,
+    "breakeven_trigger_r": 1.0,
+    "breakeven_offset_ticks": 2,
+    "use_trailing": true,
+    "trail_start_r": 1.5,
+    "trail_atr_mult": 1.5,
+    "use_dd_aware_stop": true,
+    "min_stop_distance_ticks": 2,
+    "ema_fast": 50,
+    "ema_slow": 200,
+    "rsi_period": 14,
+    "rsi_long_min": 50,
+    "rsi_long_max": 70,
+    "rsi_short_min": 30,
+    "rsi_short_max": 50,
+    "atr_period": 14,
+    "adx_period": 14,
+    "min_adx": 18,
+    "chop_lookback": 30,
+    "max_ema_crosses": 3,
+    "min_atr_ticks": 4,
+    "volume_period": 20,
+    "min_relative_volume": 0.7,
+    "breakout_volume_mult": 1.2,
+    "swing_strength": 3,
+    "level_lookback_bars": 120,
+    "breakout_lookback_bars": 10,
+    "retest_tolerance_ticks": 4,
+    "break_buffer_ticks": 1,
+    "sweep_min_ticks": 2,
+    "min_room_r": 1.0,
+    "enable_breakout_retest": true,
+    "enable_liquidity_sweep": true,
+    "require_vwap_alignment": true,
+    "bars_required": 210,
+    "window1": [
+      935,
+      1130
+    ],
+    "window2": [
+      1330,
+      1545
+    ],
+    "flatten_time": 1555,
+    "news_times_daily": [
+      830,
+      1000
+    ],
+    "news_minutes_before": 10,
+    "news_minutes_after": 15,
+    "flatten_before_news": true,
+    "enable_scaling": true,
+    "scaling_tiers": [
+      [
+        0,
+        2
+      ],
+      [
+        500,
+        3
+      ],
+      [
+        1000,
+        4
+      ]
+    ],
+    "scale_up_min_cushion_pct": 80,
+    "reduce_risk_below_cushion_pct": 60,
+    "reduced_risk_factor": 0.5,
+    "loss_streak_risk_factor": 0.75,
+    "pa_half_contracts_until_locked": true
+  }
+}
